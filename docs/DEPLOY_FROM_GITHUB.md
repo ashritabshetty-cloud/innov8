@@ -2,6 +2,17 @@
 
 This guide deploys the frontend and API from the `innov8` GitHub repository. GitHub stores the source code and triggers deployments; GitHub Pages only serves static files and cannot run this project's FastAPI backend. The steps below connect the GitHub repository to Render for both services.
 
+## Publish the frontend on GitHub Pages
+
+The project repository is named `innov8`, so its Pages URL is `https://ashritabshetty-cloud.github.io/innov8/`. The account root URL `https://ashritabshetty-cloud.github.io/` is for a separate repository named `ashritabshetty-cloud.github.io`; it is not this project's URL. The workflow in `.github/workflows/deploy-pages.yml` builds the Vite frontend and publishes it when commits reach `main`.
+
+1. Open the `innov8` repository on GitHub and choose **Settings > Pages**.
+2. Under **Build and deployment > Source**, choose **GitHub Actions** and save.
+3. Open **Actions** and check the **Deploy frontend to GitHub Pages** workflow. After it succeeds, open `https://ashritabshetty-cloud.github.io/innov8/`.
+4. To make API-backed pages work, first deploy the backend using the steps below. Then open **Settings > Secrets and variables > Actions > Variables**, create `VITE_API_BASE_URL`, and set its value to `https://<your-backend-host>/api/v1`. Rerun the Pages workflow after changing this variable.
+
+GitHub Pages can serve the frontend but cannot run FastAPI. Until a backend is deployed and `VITE_API_BASE_URL` is set, API-powered panels will not receive live data.
+
 Render can redeploy a connected service after pushes to its selected branch. See [Render's Git provider guide](https://render.com/docs/git-provider), [FastAPI deployment guide](https://render.com/docs/deploy-fastapi), and [static site guide](https://render.com/docs/static-sites).
 
 ## Before you start

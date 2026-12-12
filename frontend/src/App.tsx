@@ -19,7 +19,7 @@ export default function App() {
   return (
     <AppProvider>
       <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Suspense fallback={<div className="min-h-screen bg-[#04070d] p-8 text-sm text-slate-400">Loading GreenSched AI…</div>}>
           <Routes>
             <Route path="/" element={<LandingPage />} />
