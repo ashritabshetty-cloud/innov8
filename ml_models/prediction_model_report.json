@@ -1,0 +1,20 @@
+{
+  "training_status": "pending_insufficient_real_data",
+  "forecast_status": "training_pending_baseline_fallback",
+  "model_trained": false,
+  "model_version": "baseline-diurnal-pending-v1",
+  "active_model_name": "Pending (Baseline Diurnal Profile Active)",
+  "trained_at": null,
+  "min_required_rows": 120,
+  "available_real_rows": 0,
+  "cleaned_rows": 0,
+  "feature_rows": 0,
+  "train_rows": 0,
+  "test_rows": 0,
+  "data_source": "No real historical telemetry ingested into PostgreSQL electricity_data",
+  "regions_covered": [],
+  "models": [],
+  "region_metrics": [],
+  "feature_importance": [],
+  "note": "Model training is pending: 0 real historical records exist in PostgreSQL `electricity_data`. Ingest historical telemetry via /api/v1/ingestion/sync or CEA CSV ingestion to enable ML training."
+}

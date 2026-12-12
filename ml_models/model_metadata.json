@@ -1,0 +1,71 @@
+{
+  "selected_model": "XGBoostRegressor",
+  "trained_at": "2026-12-12T05:34:44.177048+00:00",
+  "dataset_rows": 7200,
+  "feature_rows": 7080,
+  "train_rows": 5664,
+  "test_rows": 1416,
+  "feature_columns": [
+    "zone_idx",
+    "ist_hour_sin",
+    "ist_hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "solar_window_proxy",
+    "temperature_c",
+    "demand_mw",
+    "lag_1h",
+    "lag_2h",
+    "lag_24h",
+    "rolling_mean_6h",
+    "rolling_std_6h",
+    "rolling_mean_24h"
+  ],
+  "benchmarks": {
+    "xgboost": {
+      "mae": 10.448,
+      "rmse": 17.143,
+      "r2": 0.9929,
+      "residual_std": 17.136
+    },
+    "random_forest": {
+      "mae": 10.467,
+      "rmse": 17.571,
+      "r2": 0.9925,
+      "residual_std": 17.554
+    }
+  },
+  "zone_baselines": {
+    "IN-EA": {
+      "mean_demand_mw": 26069.32,
+      "mean_temp_c": 29.89,
+      "mean_carbon_gco2_kwh": 813.26,
+      "mean_renewable_pct": 14.33
+    },
+    "IN-NE": {
+      "mean_demand_mw": 3765.57,
+      "mean_temp_c": 24.89,
+      "mean_carbon_gco2_kwh": 274.63,
+      "mean_renewable_pct": 66.88
+    },
+    "IN-NO": {
+      "mean_demand_mw": 50207.59,
+      "mean_temp_c": 26.87,
+      "mean_carbon_gco2_kwh": 601.35,
+      "mean_renewable_pct": 32.74
+    },
+    "IN-SO": {
+      "mean_demand_mw": 44414.4,
+      "mean_temp_c": 29.35,
+      "mean_carbon_gco2_kwh": 409.0,
+      "mean_renewable_pct": 47.58
+    },
+    "IN-WE": {
+      "mean_demand_mw": 54069.71,
+      "mean_temp_c": 30.85,
+      "mean_carbon_gco2_kwh": 600.94,
+      "mean_renewable_pct": 30.7
+    }
+  }
+}

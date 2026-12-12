@@ -1,0 +1,38 @@
+# Dependencies & Build
+node_modules/
+frontend/dist/
+frontend/.vite/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Local State
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+
+# Logs
+logs/
+*.log
+
+# ML Artifacts (keep directory, ignore large binaries if desired, or track trained baseline)
+# ml_models/*.joblib
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.venv-old*/
+frontend/*.tsbuildinfo
